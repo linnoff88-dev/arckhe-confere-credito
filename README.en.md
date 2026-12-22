@@ -1,12 +1,12 @@
 # Confere Crédito: do the credits your firm recorded match the tax authority’s records?
 
-[![Confere Crédito](guia/assets/banner-en.jpg)](https://inematds.github.io/confere-credito/guia/en/)
+[![Confere Crédito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 User guide
 
-Full guide (landing page and walkthrough) at **https://inematds.github.io/confere-credito/guia/en/**
+Full guide (landing page and walkthrough) at **https://linnoff88-dev.github.io/arckhe-confere-credito/guia/en/**
 
 ## What it is
 
@@ -19,7 +19,7 @@ The idea came from Roberto Dias Duarte’s [Instagram post](https://www.instagra
 ## Get started by asking your AI assistant
 
 ```
-Download https://github.com/inematds/confere-credito, run the tests and the sample reconciliation, and show me the report. Before installing anything, tell me what you plan to install and wait for my approval. Then help me replace the sample CSVs with files from one of my clients (keep real data off GitHub) and adjust the tolerance and alert threshold in config.json.
+Download https://github.com/linnoff88-dev/arckhe-confere-credito, run the tests and the sample reconciliation, and show me the report. Before installing anything, tell me what you plan to install and wait for my approval. Then help me replace the sample CSVs with files from one of my clients (keep real data off GitHub) and adjust the tolerance and alert threshold in config.json.
 ```
 
 ## The rules
@@ -36,7 +36,7 @@ Download https://github.com/inematds/confere-credito, run the tests and the samp
 
 ## The process, from start to finish
 
-1. ⚙️ Download with `git clone https://github.com/inematds/confere-credito && cd confere-credito`
+1. ⚙️ Download with `git clone https://github.com/linnoff88-dev/arckhe-confere-credito && cd confere-credito`
 2. ⚙️ Verify that it works with `python3 -m unittest discover -s tests` (11 tests)
 3. ⚙️ Run the example with `python3 confere.py dados/exemplo/cliente.csv dados/exemplo/fisco.csv --config config.json` and open `saida/relatorio.md` (7 discrepancies, 1 alert)
 4. 🧠 Choose a client and export two spreadsheets with the columns listed in [SPEC.md](SPEC.md). Keep real data on your computer and out of Git.

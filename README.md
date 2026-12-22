@@ -1,12 +1,12 @@
 # Confere Crédito: o que o escritório lançou bate com o que o Fisco mostra?
 
-[![Confere Crédito](guia/assets/banner.jpg)](https://inematds.github.io/confere-credito/guia/)
+[![Confere Crédito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/confere-credito/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-confere-credito/guia/**
 
 ## O que é
 
@@ -19,7 +19,7 @@ A ideia veio do post de Roberto Dias Duarte sobre a arquitetura tecnológica da 
 ## Começar pedindo à sua IA
 
 ```
-Baixe https://github.com/inematds/confere-credito, rode os testes e a conferência de exemplo e mostre o relatório. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois me ajude a trocar os CSVs de exemplo pelos de um cliente meu (sem dados reais no GitHub) e a ajustar a tolerância e o limite de alerta no config.json.
+Baixe https://github.com/linnoff88-dev/arckhe-confere-credito, rode os testes e a conferência de exemplo e mostre o relatório. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois me ajude a trocar os CSVs de exemplo pelos de um cliente meu (sem dados reais no GitHub) e a ajustar a tolerância e o limite de alerta no config.json.
 ```
 
 ## As regras
@@ -36,7 +36,7 @@ Baixe https://github.com/inematds/confere-credito, rode os testes e a conferênc
 
 ## O processo, do início ao fim
 
-1. ⚙️ Baixar: `git clone https://github.com/inematds/confere-credito && cd confere-credito`
+1. ⚙️ Baixar: `git clone https://github.com/linnoff88-dev/arckhe-confere-credito && cd confere-credito`
 2. ⚙️ Provar que funciona: `python3 -m unittest discover -s tests` (11 testes)
 3. ⚙️ Rodar o exemplo: `python3 confere.py dados/exemplo/cliente.csv dados/exemplo/fisco.csv --config config.json` e abrir `saida/relatorio.md` (7 divergências, 1 alerta)
 4. 🧠 Escolher um cliente e exportar duas planilhas com as colunas de [SPEC.md](SPEC.md). Dados reais ficam só no seu computador, fora do Git.

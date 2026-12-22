@@ -1,12 +1,12 @@
 # Confere Crédito: ¿lo que registró el despacho coincide con lo que muestra el Fisco?
 
-[![Confere Crédito](guia/assets/banner-es.jpg)](https://inematds.github.io/confere-credito/guia/es/)
+[![Confere Crédito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-confere-credito/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y paso a paso): **https://inematds.github.io/confere-credito/guia/es/**
+Guía completa (página de presentación y paso a paso): **https://linnoff88-dev.github.io/arckhe-confere-credito/guia/es/**
 
 ## Qué es
 
@@ -19,7 +19,7 @@ La idea surgió de la publicación de Roberto Dias Duarte sobre la arquitectura 
 ## Empieza pidiéndoselo a tu IA
 
 ```
-Descarga https://github.com/inematds/confere-credito, ejecuta las pruebas y la comprobación de ejemplo, y muéstrame el informe. Antes de instalar cualquier cosa, dime qué vas a instalar y espera mi aprobación. Después, ayúdame a sustituir los CSV de ejemplo por los de un cliente mío (sin subir datos reales a GitHub) y a ajustar la tolerancia y el umbral de alerta en config.json.
+Descarga https://github.com/linnoff88-dev/arckhe-confere-credito, ejecuta las pruebas y la comprobación de ejemplo, y muéstrame el informe. Antes de instalar cualquier cosa, dime qué vas a instalar y espera mi aprobación. Después, ayúdame a sustituir los CSV de ejemplo por los de un cliente mío (sin subir datos reales a GitHub) y a ajustar la tolerancia y el umbral de alerta en config.json.
 ```
 
 ## Las reglas
@@ -36,7 +36,7 @@ Descarga https://github.com/inematds/confere-credito, ejecuta las pruebas y la c
 
 ## El proceso de principio a fin
 
-1. ⚙️ Descarga el kit con `git clone https://github.com/inematds/confere-credito && cd confere-credito`
+1. ⚙️ Descarga el kit con `git clone https://github.com/linnoff88-dev/arckhe-confere-credito && cd confere-credito`
 2. ⚙️ Comprueba que funciona con `python3 -m unittest discover -s tests` (11 pruebas)
 3. ⚙️ Ejecuta el ejemplo con `python3 confere.py dados/exemplo/cliente.csv dados/exemplo/fisco.csv --config config.json` y abre `saida/relatorio.md` (7 discrepancias, 1 alerta)
 4. 🧠 Elige un cliente y exporta dos hojas de cálculo con las columnas de [SPEC.md](SPEC.md). Los datos reales se quedan en tu computadora, fuera de Git.
